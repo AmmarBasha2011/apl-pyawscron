@@ -1,0 +1,20 @@
+{
+  "name": "pyawscron",
+  "package": "pyawscron",
+  "version": "1.0.0",
+  "title": "مكتبة pyawscron — مكتبة pyawscron للغة APL للغة APL",
+  "description": "مكتبة pyawscron للغة APL. كلمات عربية للغة APL تلف حزمة pyawscron.",
+  "entry": "pyawscron_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyawscron"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyawscron"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyawscron"
+}
